@@ -2,7 +2,7 @@
 
 **[Open the website](https://neelpawa12345.github.io/thailand-airbnb/)** or the **[live Tableau dashboard](https://public.tableau.com/views/WhereshouldyourunanAirbnbinThailand/Bestplacestohost)**.
 
-Patong in Phuket earns the most, about ฿266,000 a year from a one-bedroom home. For steadier money, Saphan Taksin in Bangkok earns about ฿256,000, and its slowest month is 13% below average instead of 30%.
+Patong in Phuket earns the most, about ฿266,000 a year from a one-bedroom home. For steadier money, Saphan Taksin in Bangkok earns about ฿256,000. Bangkok's slowest month is 13% below average, compared to 30% in Patong.
 
 These are estimates before costs, not financial advice. The website shows the method, with screenshots of the SQL and Tableau steps.
 
